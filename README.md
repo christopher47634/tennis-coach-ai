@@ -38,7 +38,7 @@ python -m uvicorn app.main:app --host 0.0.0.0 --port 8000
 ## 技术栈
 
 - Python + FastAPI
-- MediaPipe 0.10.14（姿态估计）
+- MediaPipe 0.10.21（姿态估计）
 - OpenCV（由 mediapipe 依赖带入，视频处理；请勿再装 opencv-python*）
 - 纯HTML/CSS/JS前端（无框架无CDN）
 

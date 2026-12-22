@@ -1,9 +1,11 @@
 fastapi==0.115.6
 uvicorn[standard]==0.34.0
 python-multipart==0.0.20
-# mediapipe 0.10.14 depends on opencv-contrib-python (a full cv2 build), so do NOT
+# 0.10.14 was removed from PyPI. 0.10.21 is the last line that still ships mp.solutions
+# (0.10.30+ dropped it), which app/pipeline.py uses.
+# mediapipe depends on opencv-contrib-python (a full cv2 build), so do NOT
 # also install opencv-python / opencv-python-headless: two cv2 packages overwrite
 # each other's files. 4.10.0.84 is the last release built against numpy 1.x.
-mediapipe==0.10.14
+mediapipe==0.10.21
 opencv-contrib-python==4.10.0.84
 numpy==1.26.4
